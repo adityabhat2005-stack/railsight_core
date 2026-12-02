@@ -16,9 +16,9 @@ document.addEventListener("DOMContentLoaded", () => {
             nodes: [ {n: "MAQ (05:05)", m: 305}, {n: "KGQ (05:47)", m: 347}, {n: "CAN (07:07)", m: 427}, {n: "CLT (08:32)", m: 512} ]
         },
         {
-            no: 16610, name: "MAQ - Palakkad Passenger Local", tier: "Ordinary Passenger", dep: "05:30", delay: "15m Delay", fare: 110.00, badge: "PASSENGER COUPLING LOCAL", badgeBg: "rgba(56,189,248,0.3)",
+            no: 16610, name: "MAQ - PGT EXP", tier: "Mail/Express", dep: "05:30", delay: "15m Delay", fare: 110.00, badge: "STANDARD UNRESERVED RAKE", badgeBg: "rgba(56,189,248,0.3)",
             crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 330, endMin: 552,
-            adv: "COMPLIANCE SECURED: Cheapest Ordinary general ticket fully accepted. Lowest operation pricing tier applied.",
+            adv: "TTE PENALTY ALERT: ail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (05:30)", m: 330}, {n: "KGQ (06:20)", m: 380}, {n: "CAN (07:45)", m: 465}, {n: "CLT (09:12)", m: 552} ]
         },
         {
