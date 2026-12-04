@@ -4,7 +4,7 @@
 document.addEventListener("DOMContentLoaded", () => {
     const masterCorridorFleets = [
         {
-            no: 16345, name: "Netravati Express", tier: "Mail/Express", dep: "04:20", delay: "On Time", fare: 110.00, badge: "STANDARD RAKE", badgeBg: "var(--clr-green)",
+            no: 16345, name: "Netravati Express", tier: "Mail/Express", dep: "04:20", delay: "On Time", fare: 110.00, badge: "STANDARD RAKE", badgeBg: "var(--clr-amber)",
             crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "ORANGE", startMin: 405, endMin: 670,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAJN (04:20)", m: 405}, {n: "KGQ (05:03)", m: 460}, {n: "PAY (05:54)", m: 515}, {n: "CAN (06:32)", m: 555}, {n: "CLT (08:07)", m: 670} ]
