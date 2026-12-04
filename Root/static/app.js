@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
             nodes: [ {n: "MAJN (04:20)", m: 405}, {n: "KGQ (05:03)", m: 460}, {n: "PAY (05:54)", m: 515}, {n: "CAN (06:32)", m: 555}, {n: "CLT (08:07)", m: 670} ]
         },
         {
-            no: 16649, name: "Parasuram Express", tier: "Mail/Express", dep: "05:0", delay: "On Time", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--text-slate)",
+            no: 16649, name: "Parasuram Express", tier: "Mail/Express", dep: "05:00", delay: "On Time", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--text-slate)",
             crowd: "Heavy Volume - Expect High Density", dot: "red", alert: "ORANGE", startMin: 305, endMin: 512,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (05:00)", m: 305}, {n: "KGQ (05:39)", m: 347}, {n: "CAN (07:02)", m: 427}, {n: "CLT (08:27)", m: 512} ]
