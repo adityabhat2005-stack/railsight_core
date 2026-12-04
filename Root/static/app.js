@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
             nodes: [ {n: "MAQ (05:30)", m: 330}, {n: "KGQ (06:20)", m: 380}, {n: "CAN (07:45)", m: 465}, {n: "CLT (09:12)", m: 552} ]
         },
         {
-            no: 6486, name: "Mangaluru - Kozhikode MEMU Special", tier: "MEMU Service", dep: "06:45", delay: "On Time", fare: 110.00, badge: "HIGH-CAPACITY MEMU SERVICE", badgeBg: "var(--clr-green)",
+            no: 06486, name: "Mangaluru - Kozhikode MEMU Special", tier: "MEMU Service", dep: "06:45", delay: "On Time", fare: 110.00, badge: "HIGH-CAPACITY MEMU SERVICE", badgeBg: "var(--clr-green)",
             crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 405, endMin: 670,
             adv: "COMPLIANCE SECURED: Cheapest Ordinary general ticket or MEMU pass fully accepted.",
             nodes: [ {n: "MAQ (06:45)", m: 405}, {n: "KGQ (07:40)", m: 460}, {n: "PAY (08:35)", m: 515}, {n: "CAN (09:15)", m: 555}, {n: "CLT (11:10)", m: 670} ]
