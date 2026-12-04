@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             no: 16610, name: "Mangaluru - Palakkad Express", tier: "Mail/Express", dep: "05:30", delay: "15m Delay", fare: 110.00, badge: "STANDARD UNRESERVED RAKE", badgeBg: "rgba(56,189,248,0.3)",
-            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 330, endMin: 552,
+            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "ORANGE", startMin: 330, endMin: 552,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (05:30)", m: 330}, {n: "KGQ (06:20)", m: 380}, {n: "CAN (07:45)", m: 465}, {n: "CLT (09:12)", m: 552} ]
         },
