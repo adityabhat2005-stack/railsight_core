@@ -10,6 +10,12 @@ document.addEventListener("DOMContentLoaded", () => {
             nodes: [ {n: "MAJN (04:15)", m: 255}, {n: "KGQ (04:58)", m: 298}, {n: "CAN (06:12)", m: 372}, {n: "CLT (07:22)", m: 442} ]
         },
         {
+            no: 16345, name: "Mangaluru - Kozhikode MEMU Special", tier: "Mail/Express", dep: "04:25", delay: "On Time", fare: 110.00, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--clr-green)",
+            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 405, endMin: 670,
+            adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
+            nodes: [ {n: "MAJN (04:20)", m: 405}, {n: "KGQ (05:03)", m: 460}, {n: "PAY (05:54)", m: 515}, {n: "CAN (06:32)", m: 555}, {n: "CLT (08:07)", m: 670} ]
+        },
+        {
             no: 16649, name: "Parasuram Express", tier: "Mail/Express", dep: "05:05", delay: "On Time", fare: 143.65, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--text-slate)",
             crowd: "Heavy Volume - Expect High Density", dot: "red", alert: "ORANGE", startMin: 305, endMin: 512,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary counter tickets are completely invalid.",
@@ -22,22 +28,16 @@ document.addEventListener("DOMContentLoaded", () => {
             nodes: [ {n: "MAQ (05:30)", m: 330}, {n: "KGQ (06:20)", m: 380}, {n: "CAN (07:45)", m: 465}, {n: "CLT (09:12)", m: 552} ]
         },
         {
-            no: 06486, name: "Mangaluru - Kozhikode MEMU Special", tier: "MEMU Service", dep: "06:45", delay: "On Time", fare: 110.00, badge: "HIGH-CAPACITY MEMU SERVICE", badgeBg: "var(--clr-green)",
-            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 405, endMin: 670,
-            adv: "COMPLIANCE SECURED: Cheapest Ordinary general ticket or MEMU pass fully accepted.",
-            nodes: [ {n: "MAQ (06:45)", m: 405}, {n: "KGQ (07:40)", m: 460}, {n: "PAY (08:35)", m: 515}, {n: "CAN (09:15)", m: 555}, {n: "CLT (11:10)", m: 670} ]
-        },
-        {
-            no: 16160, name: "MAJN - Chennai Passenger Local", tier: "Ordinary Passenger", dep: "07:15", delay: "20m Delay", fare: 110.00, badge: "PASSENGER COUPLING LOCAL", badgeBg: "rgba(56,189,248,0.3)",
+            no: 16160, name: "MAQ - Chennai Express", tier: "Mail/Express", dep: "07:15", delay: "20m Delay", fare: 110.00, badge: "PASSENGER COUPLING LOCAL", badgeBg: "rgba(56,189,248,0.3)",
             crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 435, endMin: 647,
-            adv: "COMPLIANCE SECURED: Cheapest Ordinary general ticket fully accepted.",
+            adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAJN (07:15)", m: 435}, {n: "KGQ (08:12)", m: 492}, {n: "CAN (09:30)", m: 570}, {n: "CLT (10:47)", m: 647} ]
         },
         {
-            no: 15102, name: "Jan Sadharan Express", tier: "Express Run", dep: "10:45", delay: "On Time", fare: 143.65, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--text-slate)",
+            no: 22609, name: "Mangaluru Central - Coimbatore Intercity Superfast Express", tier: "Express Run", dep: "11:05", delay: "On Time", fare: 143.65, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--text-slate)",
             crowd: "Available Seating Tiers Present", dot: "green", alert: "GREEN", startMin: 645, endMin: 850,
-            adv: "FINE PROTECTION SECURED: Basic Unreserved ticket fully valid. Board any available general coach safely.",
-            nodes: [ {n: "MAQ (10:45)", m: 645}, {n: "KGQ (11:28)", m: 688}, {n: "PAY (12:15)", m: 735}, {n: "CLT (14:10)", m: 850} ]
+             adv: "CRITICAL LEGAL ADVISORY: Superfast Surcharge Ticket Required. Boarding with ordinary ticket incurs fines.",
+            nodes: [ {n: "MAQ (11:05)", m: 645}, {n: "KGQ (11:44)", m: 688}, {n: "PAY (12:29)", m: 735}, {n: "CLT (14:17)", m: 850} ]
         },
         {
             no: 16348, name: "Mangaluru - Trivandrum Express", tier: "Mail/Express", dep: "14:35", delay: "10m Delay", fare: 143.65, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--text-slate)",
