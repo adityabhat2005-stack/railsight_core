@@ -10,37 +10,37 @@ document.addEventListener("DOMContentLoaded", () => {
             nodes: [ {n: "MAJN (04:20)", m: 405}, {n: "KGQ (05:03)", m: 460}, {n: "PAY (05:54)", m: 515}, {n: "CAN (06:32)", m: 555}, {n: "CLT (08:07)", m: 670} ]
         },
         {
-            no: 16649, name: "Parasuram Express", tier: "Mail/Express", dep: "05:00", delay: "On Time", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--text-slate)",
+            no: 16649, name: "Parasuram Express", tier: "Mail/Express", dep: "05:00", delay: "On Time", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--clr-amber)",
             crowd: "Heavy Volume - Expect High Density", dot: "red", alert: "ORANGE", startMin: 305, endMin: 512,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (05:00)", m: 305}, {n: "KGQ (05:39)", m: 347}, {n: "CAN (07:02)", m: 427}, {n: "CLT (08:27)", m: 512} ]
         },
         {
-            no: 16245, name: "Mangaluru - Palakkad Express", tier: "Mail/Express", dep: "05:30", delay: "15m Delay", fare: 110.00, badge: "STANDARD UNRESERVED RAKE", badgeBg: "rgba(56,189,248,0.3)",
+            no: 16245, name: "Mangaluru - Palakkad Express", tier: "Mail/Express", dep: "05:30", delay: "15m Delay", fare: 110.00, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--clr-green)",
             crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "ORANGE", startMin: 330, endMin: 552,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (05:30)", m: 330}, {n: "KGQ (06:20)", m: 380}, {n: "CAN (07:45)", m: 465}, {n: "CLT (09:12)", m: 552} ]
         },
         {
-            no: 16160, name: "MAQ - Chennai Express", tier: "Mail/Express", dep: "07:15", delay: "20m Delay", fare: 110.00, badge: "STANDARD RAKE", badgeBg: "rgba(56,189,248,0.3)",
+            no: 16160, name: "MAQ - Chennai Express", tier: "Mail/Express", dep: "07:15", delay: "20m Delay", fare: 110.00, badge: "STANDARD RAKE", badgeBg: "var(--clr-amber)",
             crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "ORANGE", startMin: 435, endMin: 647,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (07:15)", m: 435}, {n: "KGQ (08:12)", m: 492}, {n: "CAN (09:30)", m: 570}, {n: "CLT (10:47)", m: 647} ]
         },
         {
-            no: 22609, name: "Mangaluru Central - Coimbatore Intercity Superfast Express", tier: "Superfast", dep: "11:05", delay: "On Time", fare: 143.65, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--text-slate)",
+            no: 22609, name: "Mangaluru Central - Coimbatore Intercity Superfast Express", tier: "Superfast", dep: "11:05", delay: "On Time", fare: 143.65, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--clr-green)",
             crowd: "Available Seating Tiers Present", dot: "green", alert: "RED", startMin: 645, endMin: 850,
              adv: "CRITICAL LEGAL ADVISORY: Superfast Surcharge Ticket Required. Boarding with ordinary ticket incurs fines.",
             nodes: [ {n: "MAQ (11:05)", m: 645}, {n: "KGQ (11:44)", m: 688}, {n: "PAY (12:29)", m: 735}, {n: "CLT (14:17)", m: 850} ]
         },
         {
-            no: 12602, name: "MAQ Chennai Mail Express", tier: "Superfast", dep: "13:55", delay: "15m Delay", fare: 187.85, badge: "STANDARD RAKE", badgeBg: "var(--sky-accent)",
+            no: 12602, name: "MAQ Chennai Mail Express", tier: "Superfast", dep: "13:55", delay: "15m Delay", fare: 187.85, badge: "STANDARD RAKE", badgeBg: "var(--clr-amber)",
             crowd: "Available Seating Tiers Present", dot: "green", alert: "ORANGE", startMin: 255, endMin: 442,
             adv: "CRITICAL LEGAL ADVISORY: Superfast Surcharge Ticket Required. Boarding with ordinary ticket incurs fines.",
             nodes: [ {n: "MAQ (13:55)", m: 255}, {n: "KGQ (14:33)", m: 298}, {n: "CAN (15:57)", m: 372}, {n: "CLT (17:27)", m: 442} ]
         },
         {
-            no: 16348, name: "Mangaluru - Trivandrum Express", tier: "Mail/Express", dep: "14:35", delay: "10m Delay", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--text-slate)",
+            no: 16348, name: "Mangaluru - Trivandrum Express", tier: "Mail/Express", dep: "14:35", delay: "10m Delay", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--clr-amber)",
             crowd: "Heavy Volume - Expect High Density", dot: "red", alert: "ORANGE", startMin: 875, endMin: 1057,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (14:35)", m: 875}, {n: "KGQ (15:20)", m: 920}, {n: "CAN (16:40)", m: 1000}, {n: "CLT (17:37)", m: 1057} ]
@@ -52,13 +52,13 @@ document.addEventListener("DOMContentLoaded", () => {
             nodes: [ {n: "MAQ (16:55)", m: 975}, {n: "KGQ (17:33)", m: 1025}, {n: "PAY (18:24)", m: 1068}, {n: "CAN (18:57)", m: 1105}, {n: "TLY (19:18)", m: 1128}, {n: "CLT (20:27)", m: 1165} ]
         },
         {
-            no: 16630, name: "Malabar Express (Night Corridor)", tier: "Mail/Express", dep: "18:15", delay: "On Time", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--text-slate)",
+            no: 16630, name: "Malabar Express (Night Corridor)", tier: "Mail/Express", dep: "18:15", delay: "On Time", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--clr-amber)",
             crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "ORANGE", startMin: 1095, endMin: 1300,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Passenger counter tickets are invalid.",
             nodes: [ {n: "MAQ (18:15)", m: 1095}, {n: "KGQ (19:09)", m: 1135}, {n: "CAN (20:52)", m: 1215}, {n: "CLT (22:25)", m: 1300} ]
         },
         {
-            no: 16603, name: "Maveli Express (Night Corridor)", tier: "Mail/Express", dep: "19:50", delay: "15m Delay", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--text-slate)",
+            no: 16603, name: "Maveli Express (Night Corridor)", tier: "Mail/Express", dep: "19:50", delay: "15m Delay", fare: 143.65, badge: "STANDARD RAKE", badgeBg: "var(--clr-amber)",
             crowd: "Heavy Volume - Expect High Density", dot: "red", alert: "ORANGE", startMin: 1190, endMin: 1395,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Passenger counter tickets are invalid.",
             nodes: [ {n: "MAQ (19:50)", m: 1190}, {n: "KGQ (20:35)", m: 1235}, {n: "CAN (21:55)", m: 1315}, {n: "CLT (23:15)", m: 1395} ]
