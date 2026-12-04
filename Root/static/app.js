@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const masterCorridorFleets = [
         {
             no: 16345, name: "Netravati Express", tier: "Mail/Express", dep: "04:20", delay: "On Time", fare: 110.00, badge: "STANDARD RAKE", badgeBg: "var(--clr-green)",
-            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 405, endMin: 670,
+            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "ORANGE", startMin: 405, endMin: 670,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAJN (04:20)", m: 405}, {n: "KGQ (05:03)", m: 460}, {n: "PAY (05:54)", m: 515}, {n: "CAN (06:32)", m: 555}, {n: "CLT (08:07)", m: 670} ]
         },
@@ -23,19 +23,19 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             no: 16160, name: "MAQ - Chennai Express", tier: "Mail/Express", dep: "07:15", delay: "20m Delay", fare: 110.00, badge: "STANDARD RAKE", badgeBg: "rgba(56,189,248,0.3)",
-            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "GREEN", startMin: 435, endMin: 647,
+            crowd: "Moderate Commuter Standee Load", dot: "amber", alert: "ORANGE", startMin: 435, endMin: 647,
             adv: "TTE PENALTY ALERT: Mail/Express ticket required. Basic Ordinary Passenger counter tickets are completely invalid.",
             nodes: [ {n: "MAQ (07:15)", m: 435}, {n: "KGQ (08:12)", m: 492}, {n: "CAN (09:30)", m: 570}, {n: "CLT (10:47)", m: 647} ]
         },
         {
             no: 22609, name: "Mangaluru Central - Coimbatore Intercity Superfast Express", tier: "Superfast", dep: "11:05", delay: "On Time", fare: 143.65, badge: "STANDARD UNRESERVED RAKE", badgeBg: "var(--text-slate)",
-            crowd: "Available Seating Tiers Present", dot: "green", alert: "GREEN", startMin: 645, endMin: 850,
+            crowd: "Available Seating Tiers Present", dot: "green", alert: "RED", startMin: 645, endMin: 850,
              adv: "CRITICAL LEGAL ADVISORY: Superfast Surcharge Ticket Required. Boarding with ordinary ticket incurs fines.",
             nodes: [ {n: "MAQ (11:05)", m: 645}, {n: "KGQ (11:44)", m: 688}, {n: "PAY (12:29)", m: 735}, {n: "CLT (14:17)", m: 850} ]
         },
         {
             no: 12602, name: "MAQ Chennai Mail Express", tier: "Superfast", dep: "13:55", delay: "15m Delay", fare: 187.85, badge: "STANDARD RAKE", badgeBg: "var(--sky-accent)",
-            crowd: "Available Seating Tiers Present", dot: "green", alert: "GREEN", startMin: 255, endMin: 442,
+            crowd: "Available Seating Tiers Present", dot: "green", alert: "ORANGE", startMin: 255, endMin: 442,
             adv: "CRITICAL LEGAL ADVISORY: Superfast Surcharge Ticket Required. Boarding with ordinary ticket incurs fines.",
             nodes: [ {n: "MAQ (13:55)", m: 255}, {n: "KGQ (14:33)", m: 298}, {n: "CAN (15:57)", m: 372}, {n: "CLT (17:27)", m: 442} ]
         },
